@@ -19,7 +19,10 @@ i made 8 key choices
 BOM
 [NFC-business-card-PCB-all-pos.csv](https://github.com/user-attachments/files/36513336/NFC-business-card-PCB-all-pos.csv)
 Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
-C1,220n,C_0603_1608Metric,117.275,-93,0,top
-D1,LED,LED_0805_2012Metric,111.4375,-117,0,top
-R1,47,R_0603_1608Metric,110,-93.08,0,top
-U1,NT3H2111W0FHKH,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,113,-103.1,0,top
+C1,220n,C_0603_1608Metric,117.275,-93,0,top $0.01
+D1,LED,LED_0805_2012Metric,111.4375,-117,0,top $0.01
+R1,47,R_0603_1608Metric,110,-93.08,0,top $0.01
+U1,NT3H2111W0FHKH,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,113,-103.1,0,top $0.55
+
+PCB $2
+Assembly est: $48 
