@@ -1,5 +1,0 @@
-Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
-C1,220n,C_0603_1608Metric,117.275,-93,0,top
-D1,LED,LED_0805_2012Metric,111.4375,-117,0,top
-R1,47,R_0603_1608Metric,110,-93.08,0,top
-U1,NT3H2111W0FHKH,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,113,-103.1,0,top
