@@ -1,6 +1,6 @@
 
 # Advent-badge
-Card that can show my simplex and github, with nfc, my school lunch ID, some fun math, free speech numbers, and silly wire drawings
+Card that can show my simplex and github, with nfc, my school lunch ID, some fun math, free speech numbers,and silly wire drawings
 <img width="582" height="517" alt="Screenshot_2026-12-17_17-49-01" src="https://github.com/user-attachments/assets/ca1c9241-309f-48e8-990d-ce776022afcb" />
 
 <img width="505" height="342" alt="Screenshot_2026-12-17_17-53-24" src="https://github.com/user-attachments/assets/99596fd4-f0ed-4060-b6d0-4bbafa009d7d" />
